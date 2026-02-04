@@ -1,0 +1,10 @@
+{
+    "version": 1.0,
+    "project": "reconciler",
+    "features": [
+        "Colors",
+        "Normalization",
+        "Diffing"
+    ],
+    "author": "Antigravity"
+}
